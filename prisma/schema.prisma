@@ -1,0 +1,20 @@
+// prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Flock {
+  id           String   @id @default(cuid())
+  name         String
+  breed        String?
+  startDate    DateTime
+  initialCount Int
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
