@@ -125,7 +125,7 @@ export default function Home() {
           {[1,2,3].map(i => (
             <article key={i} className="card overflow-hidden">
               <div className="relative h-40">
-                <Image src="/eggs.jpg" alt="" fill className="object-cover" />
+                <Image src="/chicks.jpg" alt="" fill className="object-cover" />
               </div>
               <div className="p-5">
                 <h4 className="font-semibold">A title of an article #{i}</h4>
@@ -137,7 +137,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Contact/Subscribe cards like Figma */}
+      {/* Contact/Subscribe cards */}
       <section className="container py-12 grid md:grid-cols-2 gap-6">
         <div className="card p-6">
           <div className="font-semibold">Contact Us</div>
